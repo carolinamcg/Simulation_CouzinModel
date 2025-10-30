@@ -1,0 +1,6 @@
+name: simulation
+dependencies:
+  - python=3
+  - pip
+  - pip:
+    - mesa
